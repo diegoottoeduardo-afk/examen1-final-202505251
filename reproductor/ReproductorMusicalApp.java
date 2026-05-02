@@ -6,8 +6,11 @@ public class ReproductorMusicalApp {
         Cancion c2 = new Cancion("Cancion 2", 185, "Artista B");
         Cancion c3 = new Cancion("Cancion 3", 240, "Artista C");
 
-        c1.reproducir();
-        c2.reproducir();
-        c3.reproducir();
+        Playlist playlist = new Playlist();
+        playlist.agregarCancion(c1);
+        playlist.agregarCancion(c2);
+        playlist.agregarCancion(c3);
+
+        playlist.mostrarPlaylist();
     }
 }
